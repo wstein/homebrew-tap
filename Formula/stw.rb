@@ -32,7 +32,7 @@ class Stw < Formula
   end
 
   test do
-    assert_equal "stw #{version}", shell_output("#{bin}/stw --version").strip
+    assert_match(/\Astw #{Regexp.escape(version.to_s)}(\+\h+)? \(/, shell_output("#{bin}/stw --version"))
     system "git", "init", "--quiet", "--initial-branch=main", testpath
     assert_match "main", shell_output("#{bin}/stw status --root . --offline")
   end
