@@ -5,18 +5,18 @@ class Stw < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/wstein/sourcesteward/releases/download/v0.6.0/stw_v0.6.0_darwin_arm64.tar.gz"
-      sha256 "58921f3194c3c81cc597c914dc22cad37d43bb801c7e45db22fbbd0f244d5019"
+      url "https://github.com/wstein/sourcesteward/releases/download/v0.7.0/stw_v0.7.0_darwin_arm64.tar.gz"
+      sha256 "0d5b84589407ea313f1b4240303d1f8656df488306043bd4da2b42f42030e820"
     else
-      url "https://github.com/wstein/sourcesteward/releases/download/v0.6.0/stw_v0.6.0_darwin_x86_64.tar.gz"
-      sha256 "a58f982e2c196af2354022c64840bc026570cb6bf2c37d81303fc2561d328fab"
+      url "https://github.com/wstein/sourcesteward/releases/download/v0.7.0/stw_v0.7.0_darwin_x86_64.tar.gz"
+      sha256 "0bc1b32f86dfbd21beefdf4f9a385be71b5653e39b78eb6d5764d43dd9520bef"
     end
   elsif Hardware::CPU.arm?
-    url "https://github.com/wstein/sourcesteward/releases/download/v0.6.0/stw_v0.6.0_linux_arm64.tar.gz"
-    sha256 "0624aa23b86d43453b7c92e772b4fc1c4403ba133b54684faa77a9753be65031"
+    url "https://github.com/wstein/sourcesteward/releases/download/v0.7.0/stw_v0.7.0_linux_arm64.tar.gz"
+    sha256 "38cd2a65e7f76a247a8236ba33d2cc4e93158c67e357602502bfdd8ad7ac6150"
   else
-    url "https://github.com/wstein/sourcesteward/releases/download/v0.6.0/stw_v0.6.0_linux_x86_64.tar.gz"
-    sha256 "563784d5fdb6e3615151d5279f9be60c845a6400ee9e3ce6be95f0a5487aa884"
+    url "https://github.com/wstein/sourcesteward/releases/download/v0.7.0/stw_v0.7.0_linux_x86_64.tar.gz"
+    sha256 "985343c2957ca4eb86b922117af7f29f3f877622082c5726b018d6684ec364ed"
   end
 
   def install
