@@ -3,6 +3,8 @@ class Stw < Formula
   homepage "https://github.com/wstein/sourcesteward"
   license "EUPL-1.2"
 
+  disable! date: "2026-12-31", because: "is a legacy release; the next planned release is v0.10.0"
+
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/wstein/sourcesteward/releases/download/v0.7.0/stw_v0.7.0_darwin_arm64.tar.gz"
